@@ -1,18 +1,18 @@
 {
-  "UUID": null,
-  "Task1.1": {
-    "len(orders)": 2185,
-    "len(unique_items)": 163,
-    "len(mapped_records)": 2185
-  },
-  "Task1.2": {
-    "most_frequent_item": "whole milk",
-    "len(frequent_itemsets)": 120
-  },
-  "Task1.3": {
-    "recommendation_for_pastry_and_soda": null,
-    "confidence_for_recommendation_for_pastry_and_soda": null,
-    "recommendations_for_sausage": null,
-    "confidences_for_recommendations_for_sausage": null
-  }
+    "UUID": "1e0d816c-7869-56b1-b3e8-234259401160",
+    "Task1.1": {
+        "len(orders)": null,
+        "len(unique_items)": null,
+        "len(mapped_records)": null
+    },
+    "Task1.2": {
+        "most_frequent_item": null,
+        "len(frequent_itemsets)": null
+    },
+    "Task1.3": {
+        "recommendation_for_pastry_and_soda": null,
+        "confidence_for_recommendation_for_pastry_and_soda": null,
+        "recommendations_for_sausage": null,
+        "confidences_for_recommendations_for_sausage": null
+    }
 }
